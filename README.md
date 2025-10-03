@@ -17,7 +17,17 @@
     git add .
 ```
 4. **Realizamos el commit**
-Creamos el commit 
 ``` bash
  git commit -m "Nombre del cambio"
+```
+
+5. **Vínculamos con GitHub**
+``` bash
+    git remote add origin <url_repositorio>
+```
+
+
+6. **Subimos los commits a GitHub**
+``` bash
+    git push origin <rama> 
 ```
